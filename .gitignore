@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environments
+.env
+.env.* 
+*.env
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# GCP keys
+*gcp-key*.json
+*service-account*.json
+
+# Docker volumes
+docker-data/
+postgres-data/
+
+# NestJS
+apps/backend/dist/
+
+# Python ETL
+apps/etl/__pycache__/
+apps/etl/.venv/
